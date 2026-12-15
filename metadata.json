@@ -1,0 +1,6 @@
+{
+  "name": "SecureScan – Web Application Security Testing Platform",
+  "description": "Modern cybersecurity workspace for authorized web application security testing, simulated vulnerability analysis, and executive PDF reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
